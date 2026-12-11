@@ -1,136 +1,106 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiteBox-Contact</title>
+    <link rel="stylesheet" href="css/contact.css">
 </head>
+
 <body>
-    <h1>Contact Us</h1>
-    <!--Navigation bar-->
-    <p>
-        <a href="index.html">Home |</a>
-        <a href="about.html">About |</a>
-        <a href="contact.html">Contact |</a>
-        <a href="menu.html">Menu |</a>
-    </p>
 
-    <main>
-        <hr>
-        <h2>Customer registration and order form</h2>
-        <hr>
-        <form action="#" method="">
-            <label for="fulname">FullName : </label>
-        
-            <input type="text" name="fullname"
-             id="fullname" placeholder="Enter fullname"
-             required>
-            <br><br>
-            <label for="email">Email Address :</label>
-            <input type="email" name="email"
-            id="email" placeholder="Enter Email Address"
-            required>
-            <br><br>
-            <label for="password">Password :</label>
-            <input type="password" name="password"
-            id="password" placeholder="Enter Password"
-            required>
-            <br><br>
-            <label for ="gender">Gender :</label>
-            <select id="gender" name="gender" required>
-                <option value="">Select Gender</option>
-                <option value="male">Male</option>
-                <option value="female">Female</option>
-                <option value="other">Other</option>
-            </select>
-            <br><br>
-            <label for="dob">Date of Birth :</label>
-            <input type="date" name="dob" id="dob" required>
-            <br><br>
-            <label for="phone">Phone number :</label>
-            <input type="tel" name="phone"
-            id="phone" placeholder="Enter Phone number"
-            required>
-            <br><br>
-            
-            <h3>Order Information</h3>
-        <label for="quantity">Quantity</label>
-        <br>
-        <input type="number" id="quantity" name="quantity">
-        <br><br>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="index.html">Home</a> |
+            <a href="Menu.html">Menu</a> |
+            <a href="About.html">About</a> |
+            <a href="Services.html">Services</a> |
+            <a href="Contact.html">Contact</a>
+        </div>
+    </nav>
 
-        <label for="deliveryDate">
-            Preferred Delivery Date
-        </label>
-        <br>
-        <input type="date" id="deliveryDate" name="deliveryDate">
-        <br><br>
+    <!-- Main Section -->
+    <main class="main-content">
 
-        <label for="food"> Select Food Item </label>
-        <br>
-<select id="food" name="food">
-            <option>
-                Veg Pizza
-            </option>
+        <div class="contact-container">
 
-            <option>
-                Cheese Burger
-            </option>
+            <!-- Contact Form -->
+            <div class="form-container">
 
-            <option>
-                White Sauce Pasta
-            </option>
+                <form class="contact-form">
 
-            <option>
-                Veg Grilled Sandwich
-            </option>
+                    <h1 class="form-title">Contact Us</h1>
 
-            <option>
-                Chocolate Brownie
-            </option>
-        </select>
-        <br><br>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" placeholder="Enter Your Name" required>
+                    <br><br>
 
-        <h3> Payment Method </h3>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter Your Email" required>
+                    <br><br>
 
-        <input type="radio" id="cash" name="payment">
-        <label for="cash"> Cash </label>
-        <br>
-        <input type="radio" id="card" name="payment">
-        <label for="card"> Card </label>
-        <br>
-        <input type="radio" id="upi" name="payment">
-        <label for="upi">UPI </label>
-        <br><br>
+                    <label for="number">Number:</label>
+                    <input type="tel" id="number" placeholder="Enter Your Number" required>
+                    <br><br>
 
-        <h3> Extras </h3>
-        <input type="checkbox" id="cheese" name="extras">
-        <label for="cheese"> Extra Cheese </label>
-        <br>
+                    <label for="address">Address:</label>
+                    <textarea id="address" cols="20" rows="3" placeholder="Enter your Address"></textarea>
+                    <br><br>
 
-        <input type="checkbox" id="drink" name="extras">
-        <label for="drink"> Cold Drink </label>
-        <br>
+                    <button type="submit" class="submit-btn">Register</button>
+                    <br><br>
 
-        <input type="checkbox" id="dessert" name="extras">
-        <label for="dessert"> Dessert </label>
-        <br><br>
+                </form>
 
-        <h3>Delivery Instructions </h3>
-        <label for="address"> Delivery Address </label>
-        <br> <textarea id="address" name="address" rows="5" cols="40"> </textarea>
-        <br><br>
+            </div>
 
-        <input type="submit" value="Place Order">
-        <input type="reset" value="Clear Form">
-   
-        </form>
+            <!-- Google Map -->
+            <div class="map-container">
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.2055100337866!2d73.83845847372041!3d18.51961296920643!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf3ec1207915%3A0xb73335cd0d52335c!2sItvedant%20-%20Pune!5e0!3m2!1sen!2sin!4v1793683704959!5m2!1sen!2sin"
+                    width="600" height="450" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+
+            </div>
+
+        </div>
+
     </main>
-    <br>
-    <h2>Visit our website</h2>
-    <p>
-        <a href="https://www.google.com">Visit Google</a>
-    </p>
-    <br>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-logo">
+            <h3>
+                <img src="./assets/images/logo.jpg" alt="Food logo" height="20" width="20">
+                <mark>BiteBox</mark>
+            </h3>
+        </div>
+
+        <div class="footer-menu">
+            <ul>
+                <li>Home</li>
+                <li>Menu</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <div>@BiteBox</div>
+            <h2>Contact</h2>
+            <p>Phone No: 8765543222</p>
+            <p>Email: cgy@gmail.com</p>
+            <p>Address: xyz flat,34, Pune</p>
+        </div>
+
+    </footer>
+
 </body>
 </html>

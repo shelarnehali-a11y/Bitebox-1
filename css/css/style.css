@@ -1,0 +1,530 @@
+
+/* ===== Universal Selector ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+/* ===== Navbar ===== */
+
+.navbar-container {
+    background-color: #A94738;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 26px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #F2D4C8;
+}
+
+/* Login Button */
+
+.login-btn {
+    background-color: white;
+    color: #A94738;
+    padding: 9px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.login-btn:hover {
+    background-color: #F4DED3;
+}
+
+/* ===== Welcome Section ===== */
+
+.welcome-section {
+    background-color: #A94738;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+.welcome-section h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.welcome-section p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.welcome-section strong {
+    color: white;
+}
+
+.welcome-section span {
+    color: #F2D4C8;
+    margin: 0 10px;
+}
+
+.welcome-section em {
+    color: white;
+}
+
+/* Common Button */
+
+.order-btn {
+    display: inline-block;
+    background-color: white;
+    color: #A94738;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.order-btn:hover {
+    background-color: #F4DED3;
+}
+
+/* ===== Banner Section ===== */
+
+.banner-section {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.banner-section img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+/* ===== Featured Dishes ===== */
+
+.featured-section {
+    background-color: #FFFAF5;
+    padding: 50px 5%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #A94738;
+    margin-bottom: 35px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #A94738;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+/* Dish Container */
+
+.dish-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Dish Card */
+
+.dish-card {
+    background-color: white;
+    border: 1px solid #EAD5C8;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.dish-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(128, 0, 0, 0.2);
+}
+
+/* Dish Images */
+
+.dish-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Dish Heading */
+
+.dish-card h3 {
+    color: #A94738;
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+/* Dish List */
+
+.dish-card ul {
+    text-align: left;
+    padding-left: 35px;
+    color: #555555;
+}
+
+.dish-card li {
+    margin: 5px 0;
+}
+
+/* Dish Rating */
+
+.dish-card p {
+    margin-top: 12px;
+}
+
+.dish-card p:first-of-type {
+    color: #e6a000;
+}
+
+/* Dish Price */
+
+.dish-card .price {
+    color: #333333;
+    font-size: 18px;
+}
+
+.dish-card del {
+    color: #999999;
+}
+
+.dish-card .price strong {
+    color: #A94738;
+    font-size: 23px;
+}
+
+/* Dish Button */
+
+.dish-card button {
+    background-color: #A94738;
+    color: white;
+    border: none;
+    padding: 11px 25px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.dish-card button:hover {
+    background-color: #713B30;
+}
+
+/* ===== Special Offers ===== */
+
+.offer-section {
+    background-color: #A94738;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px 20px;
+    margin: 30px 0;
+}
+
+.offer-content {
+    text-align: center;
+}
+
+.offer-content h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.offer-content p {
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.offer-content strong {
+    color: #F2D4C8;
+}
+
+.coupon {
+    border: 2px dashed white;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+
+.offer-image img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== Customer Reviews ===== */
+
+.customer-section {
+    background-color: #FFF5EC;
+    padding: 50px 5%;
+    text-align: center;
+}
+
+/* Customer Container */
+
+.customer-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Customer Card */
+
+.customer-card {
+    background-color: white;
+    width: 230px;
+    padding: 25px 20px;
+    border-top: 5px solid #A94738;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.customer-card:hover {
+    transform: translateY(-7px);
+}
+
+/* Customer Image */
+
+.customer-card img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #A94738;
+}
+
+/* Customer Name */
+
+.customer-card h3 {
+    color: #A94738;
+    margin: 12px 0;
+    font-size: 21px;
+}
+
+/* Customer Review */
+
+.customer-card p {
+    color: #666666;
+    font-size: 15px;
+}
+
+/* Customer Rating */
+
+.customer-card .rating {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+/* ===== Newsletter ===== */
+
+.newsletter-section {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: white;
+}
+
+.newsletter-section h2 {
+    color: #A94738;
+    font-size: 32px;
+}
+
+.newsletter-section p {
+    margin: 12px 0 25px;
+    color: #555555;
+}
+
+.newsletter-section form {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.newsletter-section input {
+    width: 320px;
+    max-width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #A94738;
+    border-radius: 5px;
+    outline: none;
+}
+
+.newsletter-section button {
+    background-color: #A94738;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.newsletter-section button:hover {
+    background-color: #713B30;
+}
+
+/* ===== Footer ===== */
+
+.footer {
+    background-color: #713B30;
+    color: white;
+    padding: 40px 5% 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-column h2,
+.footer-column h3 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+.footer-column p {
+    color: #F3E1D7;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin: 8px 0;
+    color: #F3E1D7;
+}
+
+.footer-column a {
+    color: #F3E1D7;
+}
+
+.footer-column a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Copyright */
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #D99A82;
+    margin-top: 30px;
+    padding-top: 20px;
+    color: white;
+}
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 900px) {
+
+    .dish-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .dish-container {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .welcome-section h2 {
+        font-size: 28px;
+    }
+
+    .offer-content h2 {
+        font-size: 26px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+}

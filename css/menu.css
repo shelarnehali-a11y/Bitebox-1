@@ -1,0 +1,232 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #FFF5EC;
+    color: #333;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #A94738;
+    padding: 20px;
+    text-align: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    margin: 15px;
+}
+
+.nav-links a:hover {
+    color: #F2D4C8;
+    text-decoration: underline;
+}
+
+/* Main Content */
+.main-content {
+    width: 90%;
+    margin: 30px auto;
+}
+
+/* Section Title */
+.section-title {
+    color: #A94738;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Popular Dishes */
+.popular-section {
+    margin-bottom: 35px;
+}
+
+.food-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Food Cards */
+.food-card {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    border-bottom: 5px solid #A94738;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.food-card h3 {
+    color: #A94738;
+    margin: 15px 0;
+}
+
+.food-card p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+/* Food Price */
+.food-price {
+    color: #713B30;
+    font-weight: bold;
+}
+
+.food-price del {
+    color: gray;
+    margin-right: 5px;
+}
+
+/* Food Buttons */
+.food-buttons {
+    margin-top: 15px;
+}
+
+.order-btn,
+.cart-btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.order-btn {
+    background-color: #A94738;
+    color: white;
+}
+
+.cart-btn {
+    background-color: #713B30;
+    color: white;
+}
+
+.order-btn:hover,
+.cart-btn:hover {
+    background-color: #C7654D;
+}
+
+/* Food Categories */
+.category-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #A94738;
+}
+
+.category-list {
+    padding-left: 25px;
+    line-height: 2;
+    color: #713B30;
+}
+
+/* Order Section */
+.order-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #A94738;
+}
+
+.order-list {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+/* Restaurant Information */
+.restaurant-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #A94738;
+}
+
+.restaurant-block p {
+    background-color: #FFF5EC;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    color: #713B30;
+}
+
+.restaurant-inline {
+    background-color: #A94738;
+    color: white;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    background-color: #713B30;
+    color: white;
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Footer Logo */
+.footer-logo h3 {
+    font-size: 24px;
+}
+
+.footer-logo img {
+    vertical-align: middle;
+    border-radius: 50%;
+}
+
+.footer-logo mark {
+    background-color: transparent;
+    color: white;
+}
+
+/* Footer Menu */
+.footer-menu ul {
+    list-style: none;
+}
+
+.footer-menu li {
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+.footer-menu li:hover {
+    color: #F2D4C8;
+}
+
+/* Footer Contact */
+.footer-contact h2 {
+    color: #F2D4C8;
+    margin: 12px 0;
+}
+
+.footer-contact p {
+    margin: 10px 0;
+    font-size: 14px;
+}

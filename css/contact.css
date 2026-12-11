@@ -1,0 +1,165 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #FFF5EC;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #A94738;
+    padding: 20px;
+    text-align: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    margin: 15px;
+}
+
+.nav-links a:hover {
+    color: #F2D4C8;
+    text-decoration: underline;
+}
+
+/* Main Content */
+.main-content {
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* Contact Container */
+.contact-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Form Container */
+.form-container {
+    background-color: white;
+    padding: 30px;
+    width: 400px;
+    border-radius: 12px;
+    border-top: 5px solid #A94738;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Title */
+.form-title {
+    color: #A94738;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Form Labels */
+.contact-form label {
+    display: inline-block;
+    color: #713B30;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Form Inputs */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 8px;
+    outline: none;
+}
+
+/* Input Focus */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #A94738;
+}
+
+/* Submit Button */
+.submit-btn {
+    background-color: #A94738;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.submit-btn:hover {
+    background-color: #713B30;
+}
+
+/* Google Map */
+.map-container iframe {
+    width: 550px;
+    max-width: 100%;
+    height: 400px;
+    border: 3px solid #A94738;
+    border-radius: 12px;
+}
+
+/* Footer */
+.footer {
+    background-color: #713B30;
+    color: white;
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Footer Logo */
+.footer-logo h3 {
+    font-size: 24px;
+}
+
+.footer-logo img {
+    vertical-align: middle;
+    border-radius: 50%;
+}
+
+.footer-logo mark {
+    background-color: transparent;
+    color: white;
+}
+
+/* Footer Menu */
+.footer-menu ul {
+    list-style: none;
+}
+
+.footer-menu li {
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+.footer-menu li:hover {
+    color: #F2D4C8;
+}
+
+/* Footer Contact */
+.footer-contact h2 {
+    color: #F2D4C8;
+    margin: 12px 0;
+}
+
+.footer-contact p {
+    margin: 10px 0;
+    font-size: 14px;
+}

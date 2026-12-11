@@ -1,0 +1,162 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #FFF5EC;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #A94738;
+    padding: 20px;
+    text-align: center;
+}
+
+.nav-links {
+    padding: 5px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    margin: 15px;
+}
+
+.nav-links a:hover {
+    color: #F2D4C8;
+    text-decoration: underline;
+}
+
+/* Main Content */
+.main-content {
+    width: 85%;
+    margin: 30px auto;
+}
+
+/* About Section */
+.about-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #A94738;
+}
+
+/* Story Section */
+.story-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #A94738;
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #A94738;
+}
+
+/* Section Headings */
+.section-title {
+    color: #A94738;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* Section Paragraphs */
+.section-text {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Horizontal Line */
+.section-line {
+    border: none;
+    border-top: 2px solid #A94738;
+    margin-bottom: 20px;
+}
+
+/* Chef Message */
+.chef-message {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Contact Details */
+.contact-details {
+    background-color: #FFF5EC;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    color: #713B30;
+}
+
+.contact-details p {
+    margin: 8px 0;
+}
+
+/* Footer */
+.footer {
+    background-color: #713B30;
+    color: white;
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Footer Logo */
+.footer-logo h3 {
+    font-size: 24px;
+}
+
+.footer-logo img {
+    vertical-align: middle;
+    border-radius: 50%;
+}
+
+.footer-logo mark {
+    background-color: transparent;
+    color: white;
+}
+
+/* Footer Menu */
+.footer-menu ul {
+    list-style: none;
+}
+
+.footer-menu li {
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+.footer-menu li:hover {
+    color: #F2D4C8;
+}
+
+/* Footer Contact */
+.footer-contact h2 {
+    color: #F2D4C8;
+    margin: 12px 0;
+}
+
+.footer-contact p {
+    margin: 10px 0;
+    font-size: 14px;
+}
